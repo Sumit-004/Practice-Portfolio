@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="C:\Users\91952\Desktop\Ducat Classes\Tasks\Portfolio\portfolio.css">
+
+    <style>
+        .aboutHero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 100px;
+            width: 100%;
+            margin-top: 90px;
+            padding: 50px 180px;
+        }
+
+        .hero-tag {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #132144;
+            border: 1px solid #5e91d3;
+            border-radius: 20px;
+            height: 30px;
+            width: 100px;
+            padding: 5px 10px;
+            margin-bottom: 24px;
+        }
+
+        .hero-tag .empty {
+            background-color: #5e91d3;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+        }
+
+        .hero-tag p {
+            color: #5e91d3;
+            font-size: 12px;
+        }
+
+        .aboutHero-left h1 {
+            color: white;
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+
+        .aboutHero-left h3 {
+            font-size: 30px;
+            font-weight: bold;
+            color: #5e91d3;
+        }
+
+        .social-icons {
+            margin-top: 40px;
+            display: flex;
+            gap: 16px;
+        }
+
+        .social-icons span {
+            border: 1px solid #ffffff1f;
+            border-radius: 50%;
+            padding: 12px;
+        }
+
+        .social-icons span i {
+            font-size: 18px;
+            color: #697283;
+        }
+
+        .aboutHero-middle {
+            display: flex;
+            justify-content: center;
+            border-radius: 30px;
+            position: relative;
+        }
+
+        .aboutHero-middle img {
+            width: 447px;
+            height: 400px;
+            border-radius: 30px;
+            object-fit:cover;
+
+        }
+
+        .aboutHero-right {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .main span {
+            color: white;
+            font-weight: 700;
+            border-bottom: #0072FC 2px solid;
+            padding-bottom: 2px;
+            ;
+        }
+
+        .aboutHero-right .main {
+            font-size: 16px;
+            color: #9eacc9;
+        }
+
+        .aboutHero-right .other {
+            font-size: 14px;
+            font-style: italic;
+            color: #6f7e9f;
+        }
+
+        .about-exper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-top: #ffffff1a 1px solid;
+            border-bottom: #ffffff1a 1px solid;
+
+        }
+
+        .exp-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+
+        }
+
+        .exp-box h3 {
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .exp-box p {
+            color: #9eacc9;
+            font-size: 10px;
+        }
+
+        .resume {
+            color: black;
+            font-weight: 600;
+            background-color: white;
+            font-size: 14px;
+            padding: 25px 24px;
+            border: none;
+            border-radius: 12px;
+        }
+
+        .resume i {
+            font-size: 12px;
+        }
+
+        .contact {
+            font-size: 14px;
+            padding: 25px 18px;
+            border: none;
+            border-radius: 12px;
+            color: white;
+            background-color: transparent;
+            border: 1px solid #9eacc9;
+            font-weight: 600;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 16px;
+        }
+
+        /* Beyond Code */
+
+        .beyond-code {
+            max-width: 1380px;
+            margin: 100px 200px;
+            padding: 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+
+            background: #162033;
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: 30px;
+        }
+
+        .beyond-left {
+            width: 45%;
+        }
+
+        .beyond-left h2 {
+            font-size: 24px;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .beyond-left h2 span {
+            color: #3b82f6;
+        }
+
+        .intro {
+            color: #8d98ab;
+            font-size: 16px;
+            margin-bottom: 35px;
+            width: 100%;
+        }
+
+        .hobby {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 10px;
+        }
+
+        .hobby i {
+            font-size: 16px;
+            width: 28px;
+        }
+
+        .hobby span {
+            color: #d7dce6;
+            font-size: 16px;
+        }
+
+        .coffee {
+            color: #facc15;
+        }
+
+        .game {
+            color: #a855f7;
+        }
+
+        .learn {
+            color: #3b82f6;
+        }
+
+        /* Right Side */
+
+        .beyond-right {
+            display: flex;
+            width: 55%;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            /* padding-left: 80px; */
+        }
+
+        .stat-card {
+            height: 90px;
+            width: 235px;
+            background: #111a2b;
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: 16px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .stat-card h3 {
+            color: #fff;
+            font-size: 24px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .stat-card p {
+            color: #6d7687;
+            font-size: 12px;
+        }
+
+        .middleImage-icon{
+            width: 70px;
+            height: 70px;
+            background-color: #171427;
+            border-radius: 20%;
+            border: 1px solid rgba(255, 255, 255, .08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .middleImage-icon i{
+            font-size: 36px;
+        }
+
+        .right{
+            position: absolute;
+            right: -30px;
+            top: -30px;
+        }
+
+        .left{
+            position: absolute;
+            left: -30px;
+            bottom: -30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NavBar -->
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-code" style="color: #2B7FFF; font-size: 24px; background-color: transparent;"></i>
+            <h1 style="color: white; font-size: 24px; background-color: transparent;">SUMIT</h1>
+        </div>
+        <div class="navLinks">
+            <span><a href="C:\Users\91952\Desktop\Ducat Classes\Tasks\Portfolio\Portfolio Home.html">Home</a></span>
+            <span style="color: #0072FC; border-bottom: #0072FC solid 2px;">About</span>
+            <span><a
+                    href="C:\Users\91952\Desktop\Ducat Classes\Tasks\Portfolio\Portfolio Projects.html">Projects</a></span>
+            <span><a
+                    href="C:\Users\91952\Desktop\Ducat Classes\Tasks\Portfolio\Portfolio Contact.html">Contact</a></span>
+            <button class="hireButton">Hire Me</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="aboutHero">
+        <div class="aboutHero-left">
+            <div class="hero-tag">
+                <div class="empty"></div>
+                <p>Who I Am</p>
+            </div>
+            <h1>I'm Sumit</h1>
+            <h3>Full Stack Developer</h3>
+            <div class="social-icons">
+                <span><i class="fa-brands fa-linkedin"></i></span>
+                <span><i class="fa-brands fa-github"></i></span>
+                <span><i class="fa-brands fa-instagram"></i></span>
+            </div>
+        </div>
+        <div class="aboutHero-middle">
+            <img src="C:\Users\91952\Downloads\WhatsApp Image 2026-06-30 at 4.54.32 PM.jpeg" alt="">
+            <div class="middleImage-icon right">
+                <i class="fa-brands fa-react" style="color: #00D3F3;"></i>
+            </div>
+            <div class="middleImage-icon left">
+                <i class="fa-brands fa-node-js" style="color: #00C950;"></i>
+            </div>
+        </div>
+        <div class="aboutHero-right">
+            <div class="hero-tag">
+                <div class="hy">👋</div>
+                <p>Hey</p>
+            </div>
+            <p class="main">I am a <span>Full Stack MERN Developer</span> based in New Delhi.</p>
+            <p class="other">"I don't just write code; I write logic that solves real-world problems."</p>
+            <div class="about-exper">
+                <div class="year exp-box">
+                    <h3>2+</h3>
+                    <p>YEARS</p>
+                </div>
+                <div class="project exp-box">
+                    <h3>20+</h3>
+                    <p>PROJECTS</p>
+                </div>
+                <div class="student exp-box">
+                    <h3>500+</h3>
+                    <p>STUDENTS</p>
+                </div>
+            </div>
+            <div class="buttons">
+                <button class="resume"><i class="fa-solid fa-eye" style="margin-right: 8px;"></i>Resume</button>
+                <button class="contact">Let's Connect <i class="fa-solid fa-arrow-right"
+                        style="margin-left: 8px;"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission -->
+
+    <section class="mission">
+        <h2 class="section-title">
+            My <span>Mission</span>
+        </h2>
+
+        <div class="mission-container">
+
+            <div class="mission-card">
+                <div class="missin-iconbox blue">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
+
+                <h3>Development</h3>
+
+                <p>
+                    Building robust web applications using
+                    the MERN stack. I focus on clean
+                    architecture, API security, and
+                    responsive UI design.
+                </p>
+            </div>
+
+            <div class="mission-card">
+                <div class="missin-iconbox purple">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                </div>
+
+                <h3>Training</h3>
+
+                <p>
+                    Breaking down complex coding
+                    concepts into simple, digestible
+                    lessons. Trained 500+ students to
+                    become job-ready developers.
+                </p>
+            </div>
+
+            <div class="mission-card">
+                <div class="missin-iconbox green">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </div>
+
+                <h3>Mentorship</h3>
+
+                <p>
+                    Guiding aspiring developers on career
+                    paths, resume building, and cracking
+                    technical interviews in the tech
+                    industry.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education -->
+
+    <section class="education">
+
+        <h2 class="section-title">
+            Education & <span>Certifications</span>
+        </h2>
+
+        <div class="education-container">
+
+            <!-- Card 1 -->
+            <div class="education-card">
+
+                <div class="edu-icon">
+                    <span>
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </span>
+                </div>
+
+                <div class="edu-content">
+
+                    <h3>Bachelor Of Computer Application (BCA)</h3>
+
+                    <div class="edu-info firstInfo">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <span>MD University (Rohtak)</span>
+                    </div>
+
+                    <div class="edu-info">
+                        <i class="fa-solid fa-school"></i>
+                        <span>
+                            Aggarwal College Ballabgarh, Faridabad
+                        </span>
+                    </div>
+
+                    <p class="edu-year">2022 - 2025</p>
+
+                    <p class="description">
+                        Graduated with a focus on Software Development,
+                        Data Structures, and Computer Science fundamentals.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="education-card">
+
+                <div class="edu-icon">
+                    <span>
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </span>
+                </div>
+
+                <div class="edu-content">
+
+                    <h3>Senior Secondary (12th Grade)</h3>
+
+                    <div class="edu-info firstInfo">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <span>Haryana Board</span>
+                    </div>
+
+                    <div class="edu-info">
+                        <i class="fa-solid fa-school"></i>
+                        <span>
+                            Government Senior Secondary School, Ballabgarh
+                        </span>
+                    </div>
+
+                    <p class="edu-year">2021 - 2022</p>
+
+                    <p class="description">
+                        Completed with a focus in Commerce
+                        (Accounts, Mathematics).
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Life Beyond Code -->
+
+    <section class="beyond-code">
+
+        <div class="beyond-left">
+
+            <h2>Life <span>Beyond Code</span></h2>
+
+            <p class="intro">
+                When I'm not debugging or teaching, you can find me exploring
+                new things. I believe a balanced mind writes better code.
+            </p>
+
+            <div class="hobby">
+                <i class="fa-solid fa-mug-hot coffee"></i>
+                <span>Caffeine Enthusiast (Coffee > Tea)</span>
+            </div>
+
+            <div class="hobby">
+                <i class="fa-solid fa-gamepad game"></i>
+                <span>Occasional Gamer</span>
+            </div>
+
+            <div class="hobby">
+                <i class="fa-solid fa-user-graduate learn"></i>
+                <span>Constant Learner</span>
+            </div>
+
+        </div>
+
+        <div class="beyond-right">
+
+            <div class="stat-card">
+                <h3>2+</h3>
+                <p>Years Coding</p>
+            </div>
+
+            <div class="stat-card">
+                <h3><i class="fa-solid fa-infinity"></i></h3>
+                <p>Bugs Fixed</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>100%</h3>
+                <p>Dedication</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>WebGyaan</h3>
+                <p>My Brand</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <div class="footContainer">
+            <div class="box details">
+                <h1>SUMIT</h1>
+                <p>Full Stack Web Developer & Trainer. Passionate about building scalable applications and mentoring the
+                    next generation of developers.</p>
+                <div class="footerIcons">
+                    <span><i class="fa-brands fa-github"></i></span>
+                    <span><i class="fa-brands fa-instagram"></i></span>
+                    <span><i class="fa-brands fa-linkedin"></i></span>
+                </div>
+            </div>
+            <div class="box quickLink">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li>Home</li>
+                    <li>Projects</li>
+                    <li>About Me</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h2>Get in Touch</h2>
+                <div class="getTouch">
+                    <div><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="touchDetail">
+                        <h3>Location</h3>
+                        <p>New Delhi,India</p>
+                    </div>
+                </div>
+                <div class="getTouch">
+                    <div><i class="fa-solid fa-envelope"></i></div>
+                    <div class="touchDetail">
+                        <h3>Email</h3>
+                        <p>sh.sumit2004@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="lastText">
+            <div>© 2026 Sumit. All rights reserved.</div>
+            <div>Made with Love using MERN Stack</div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
